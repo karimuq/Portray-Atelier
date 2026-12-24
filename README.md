@@ -27,6 +27,19 @@
 
 ---
 
+
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/workspace.png" alt="Portray Atelier Workspace" width="49%" />
+  <img src="screenshots/brushes.png" alt="Portray Atelier Brush Library & Workspace Presets" width="49%" />
+</p>
+<p align="center">
+  <img src="screenshots/canvas.png" alt="Portray Atelier Canvas" width="80%" />
+</p>
+
 ## Highlights
 
 - **Silky-Smooth Brush Engine** — high-frequency coalesced stylus input, StreamLine stabilizer, C1-continuous midpoint Bézier curves, tapered-capsule bridging for crisp round pens, 6-stop smoothstep airbrush falloff, and single-pass per-stroke compositing.
